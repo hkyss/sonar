@@ -41,7 +41,7 @@ jobs:
 
       - run: composer install --no-interaction --prefer-dist
 
-      - run: vendor/bin/phpstan analyse --no-progress
+      - run: vendor/bin/phpstan analyse --no-progress --memory-limit=1G
 
       - run: vendor/bin/php-cs-fixer fix --dry-run --diff
 
