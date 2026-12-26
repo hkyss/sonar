@@ -69,7 +69,17 @@
     "stan": "phpstan analyse --memory-limit=1G"
   },
   "config": {
-    "sort-packages": true
+    "sort-packages": true,
+    "policy": {
+      "advisories": {
+        "ignore-id": [
+          "PKSA-f7y1-63y2-26n7",
+          "PKSA-4m8w-st5d-6d84",
+          "PKSA-b3p7-s4gx-q5h5",
+          "PKSA-nd2j-dhbc-377c"
+        ]
+      }
+    }
   },
   "minimum-stability": "stable",
   "prefer-stable": true,
