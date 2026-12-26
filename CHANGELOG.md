@@ -12,6 +12,12 @@ markup and its CSS are not: they are output, not API.
 
 ## [Unreleased]
 
+## [1.2.3] — 2026-12-26
+
+### Fixed
+
+- `composer stan` and `composer check` give PHPStan 1 GB. They stopped on PHP's default of 128 MB.
+
 ## [1.2.2] — 2026-11-19
 
 ### Fixed
