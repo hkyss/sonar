@@ -12,7 +12,7 @@ markup and its CSS are not: they are output, not API.
 
 ## [Unreleased]
 
-## [1.2.3] — 2026-12-24
+## [1.2.3] — 2026-12-26
 
 ### Fixed
 
